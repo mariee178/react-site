@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.fon {
+    background-image: url('assets/fon.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.leaf {
+    background-image: url('assets/leaf.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+
+/* body {
+    font-family: 'Ruberoid';
+} */
